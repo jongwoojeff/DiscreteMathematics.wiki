@@ -1,4 +1,4 @@
-Welcome to the DiscreteMathematics wiki!
+Welcome to the DiscreteMathematics wiki! Discrete mathematics can be daunting and hard to wrap your head around. With this extremely summarized study guide, I hope you make better understanding of the subject. Try solving the examples on your own and you will get better by doing so. Good luck!
 
 # Contents
 ## 0. Introduction
