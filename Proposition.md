@@ -32,3 +32,8 @@ The attribute assigned to a proposition in respect of its truth(**T**) or falseh
 # Logical Operation and Compound Proposition
 ## Negation(NOT): ~p or ¬p
 negation of a proposition reverses the truth value of that proposition.
+
+|  p  |  ¬p  |
+|-----|------|
+|  T  |   F  |
+|  F  |   T  |
