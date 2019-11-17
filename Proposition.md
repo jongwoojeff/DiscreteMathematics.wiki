@@ -30,3 +30,5 @@ The attribute assigned to a proposition in respect of its truth(**T**) or falseh
    **This is not a proposition since the truth value cannot be determined as the ranges of values for x and y are not suggested**
 
 # Logical Operation and Compound Proposition
+## Negation(NOT): ~p or ¬p
+negation of a proposition reverses the truth value of that proposition.
