@@ -35,5 +35,5 @@ negation of a proposition reverses the truth value of that proposition.
 
 |  p  |  ¬p  |
 |-----|------|
-|  T  |   F  |
-|  F  |   T  |
+|  T  |   F |
+|  F  |   T |
