@@ -6,7 +6,9 @@ The attribute assigned to a proposition in respect of its truth(**T**) or falseh
 
 ## Examples
 1. The capital of the United States is Washington, D.C
+
 **This is a proposition and it's true.**
 
 2. X + 1 = 2
+
 **This is not a proposition as the equation can true/false depending on x value**
