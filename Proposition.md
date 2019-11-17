@@ -11,7 +11,7 @@ The attribute assigned to a proposition in respect of its truth(**T**) or falseh
 
 2. x + 1 = 2
 
-   **This is not a proposition as the equation can true/false depending on x value**
+   **This is not a proposition as the equation can be true/false depending on the x value**
 
 3. 1 + 1 = 3 
 
