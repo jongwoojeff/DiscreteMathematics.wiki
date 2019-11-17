@@ -4,7 +4,7 @@ An equation or a statement that holds a truth value that can be derived with obj
 ## Truth Value
 The attribute assigned to a proposition in respect of its truth(**T**) or falsehood(**F**)
 
-## Examples
+### Examples
 1. The capital of the United States is Washington, D.C
 
    **This is a proposition and it is true.**
