@@ -16,3 +16,13 @@ The attribute assigned to a proposition in respect of its truth(**T**) or falseh
 3. 1 + 1 = 3 
 
    **This is a proposition and it is false**
+
+4. There is more than one integer n such that 2^n = n^2
+
+   **This is a proposition and it is true (n = 2, 4)**
+
+5. For all real numbers a, there is only one solution to a^2 = 1
+ 
+   **This is a proposition and it is false (a = 1, -1)**
+
+# Logical Operation and Compound Proposition
