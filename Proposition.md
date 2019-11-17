@@ -46,9 +46,11 @@ Negate the propositions and find the resulting truth value
    **¬p: 4 is not a positive integer, F**
 
 2. q: 3 + 5 = 4
+
    **¬q: 3 + 5 ≠ 4, T**
 
 3. r: New York is in the United States
+
    **¬r: New York is not in the United States, F**
 
 ## Conjunction(AND): p ∧ q
