@@ -1,1 +1,1 @@
-test
+![test](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/alg_numtype_narr_difftype_graphik_1.png)
