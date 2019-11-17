@@ -33,7 +33,7 @@ The attribute assigned to a proposition in respect of its truth(**T**) or falseh
 ## Negation(NOT): ~p or ¬p
 negation of a proposition reverses the truth value of that proposition.
 
-|  p  |  ¬p  |
+|  p  | ¬p |
 |-----|------|
-|  T  |   F |
-|  F  |   T |
+|  T  |  F |
+|  F  |  T |
