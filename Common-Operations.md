@@ -1,1 +1,1 @@
-sigma
+sigma  Σ
