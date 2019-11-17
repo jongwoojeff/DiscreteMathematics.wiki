@@ -25,4 +25,8 @@ The attribute assigned to a proposition in respect of its truth(**T**) or falseh
  
    **This is a proposition and it is false (a = 1, -1)**
 
+6. x = y
+
+   **This is not a proposition since the truth value cannot be determined as the ranges of values for x and y are not suggested**
+
 # Logical Operation and Compound Proposition
