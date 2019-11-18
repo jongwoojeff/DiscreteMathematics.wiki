@@ -54,7 +54,7 @@ Negate the propositions and find the resulting truth value
    **¬r: New York is not in the United States, F**
 
 ## Conjunction(AND): p ∧ q
-When statements p and q are propositions, p ∧ q is only true when both p and q are true
+When statements p and q are propositions, _**p ∧ q is only true when both p and q are true**_
 
 | p | q | p ∧ q |
 |-----|------|---|
@@ -63,4 +63,14 @@ When statements p and q are propositions, p ∧ q is only true when both p and q
 | F | T | F |
 | F | F | F |
 
+### Examples
+Use conjunction to combine given propositions and find the resulting truth value
+
+1. p: 4 is a positive integer, q: 2+6 = 0
+
+   **p ∧ q = F since 2 + 6 = 8**
+
+2. r: New York is in the United States, s: Vancouver is in Canada
+
+   **r ∧ s = T since both propositions are true**
 
