@@ -116,6 +116,8 @@ XOR can be also expressed using AND, OR, and NOT
 | F | T |   **T**   | T | F | T | F | **T** |
 | F | F |   **F**   | T | T | F | F | **F** | 
 
+This is called [Logical Equivalence](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence)
+
 # How to approach a compound proposition
 pro tip when you are faced with a complex ugly looking compound proposition
 
