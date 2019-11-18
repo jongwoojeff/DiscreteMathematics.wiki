@@ -131,15 +131,8 @@ Follow the priorities!
 ### Example
 Construct a truth table for ¬(p ∧ q) ⊕ (¬p V q)
 
-¬(p ∧ q) ⊕ (¬p V q)                    
-  ......     ..
-    2         1
-........    ........
-    3           4   
-......................
-          5
+From left to right following the priorities ->
 
-           1     2         3         4              5
 | p | q | ¬p | p ∧ q | ¬(p ∧ q) | ¬p V q |¬(p ∧ q) ⊕ (¬p V q)
 |---|---|----|----|--------|--------|--------------------|
 | T | T | F | T | F | T | **T** |
