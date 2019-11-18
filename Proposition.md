@@ -105,4 +105,4 @@ When statements p and q are propositions, **p ⊕ q is only true when exactly on
 | F | T | T |
 | F | F | F |
 
-There is another way to express XOR using AND, OR, and NOT but we'll get there in Logical Equivalence!
+There is another way to express XOR using AND, OR, and NOT but we'll get there in [Logical Equivalence](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence)!
