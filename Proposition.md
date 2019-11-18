@@ -95,7 +95,7 @@ Use disjunction to combine given propositions and find the resulting truth value
 
    **r ∨ s = T since both propositions are true**
 
-## Exclusive Or(XOR): p ⊕ q
+## Exclusive OR(XOR): p ⊕ q
 When statements p and q are propositions, **p ⊕ q is only true when exactly only one proposition is true**
 
 | p | q | p ⊕ q |
@@ -106,3 +106,13 @@ When statements p and q are propositions, **p ⊕ q is only true when exactly on
 | F | F | F |
 
 There is another way to express XOR using AND, OR, and NOT but we'll get there in [Logical Equivalence](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence)!
+
+# How to approach compound proposition
+pro tip when you are faced with a complex ugly looking compound proposition
+
+Follow the priorities!
+
+1. brackets ()
+2. negation ¬
+3. conjunction ∧
+4. disjunction V
