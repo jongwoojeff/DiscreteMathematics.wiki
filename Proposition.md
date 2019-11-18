@@ -74,3 +74,35 @@ Use conjunction to combine given propositions and find the resulting truth value
 
    **r ∧ s = T since both propositions are true**
 
+## Disjunction(OR): p ∨ q
+When statements p and q are propositions, **only one needs to be true for p ∨ q to be true**
+
+| p | q | p ∨ q |
+|-----|------|---|
+| T | T | T |
+| T | F | T |
+| F | T | T |
+| F | F | F |
+
+### Examples
+Use disjunction to combine given propositions and find the resulting truth value
+
+1. p: 4 is a positive integer, q: 2+6 = 0
+
+   **p ∨ q = T since p is true**
+
+2. r: New York is in the United States, s: Vancouver is in Canada
+
+   **r ∨ s = T since both propositions are true**
+
+## Exclusive Or(XOR): p ⊕ q
+When statements p and q are propositions, **p ⊕ q is only true when exactly only one proposition is true**
+
+| p | q | p ⊕ q |
+|-----|------|---|
+| T | T | F |
+| T | F | T |
+| F | T | T |
+| F | F | F |
+
+There is another way to express XOR using AND, OR, and NOT but we'll get there in Logical Equivalence!
