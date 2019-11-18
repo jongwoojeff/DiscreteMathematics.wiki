@@ -127,3 +127,22 @@ Follow the priorities!
 2. negation ¬
 3. conjunction ∧
 4. disjunction V
+
+### Example
+Construct a truth table for ¬(p ∧ q) ⊕ (¬p V q)
+
+¬(p ∧ q) ⊕ (¬p V q)                    
+  -----      --
+    2         1
+--------    --------
+    3           4   
+----------------------
+          5
+
+           1     2         3         4              5
+| p | q | ¬p | p ∧ q | ¬(p ∧ q) | ¬p V q |¬(p ∧ q) ⊕ (¬p V q)
+|---|---|----|----|--------|--------|--------------------|
+| T | T | F | T | F | T | **T** |
+| T | F | F | F | T | F | **T** | 
+| F | T | T | F | T | T | **F** |
+| F | F | T | F | T | T | **F** | 
