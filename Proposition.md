@@ -54,7 +54,7 @@ Negate the propositions and find the resulting truth value
    **¬r: New York is not in the United States, F**
 
 ## Conjunction(AND): p ∧ q
-When statements p and q are propositions, _**p ∧ q is only true when both p and q are true**_
+When statements p and q are propositions, **p ∧ q is only true when both p and q are true**
 
 | p | q | p ∧ q |
 |-----|------|---|
