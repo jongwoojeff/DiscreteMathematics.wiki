@@ -107,7 +107,7 @@ When statements p and q are propositions, **p ⊕ q is only true when exactly on
 
 There is another way to express XOR using AND, OR, and NOT but we'll get there in [Logical Equivalence](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence)!
 
-# How to approach compound proposition
+# How to approach a compound proposition
 pro tip when you are faced with a complex ugly looking compound proposition
 
 Follow the priorities!
