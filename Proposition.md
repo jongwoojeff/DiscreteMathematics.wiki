@@ -105,7 +105,16 @@ When statements p and q are propositions, **p ⊕ q is only true when exactly on
 | F | T | T |
 | F | F | F |
 
-There is another way to express XOR using AND, OR, and NOT but we'll get there in [Logical Equivalence](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence)!
+XOR can be also expressed using AND, OR, and NOT
+
+ p ⊕ q ≡ (¬p ∧ q) V (p ∧ ¬q)
+
+| p | q |p ⊕ q | ¬p | ¬q | ¬p ∧ q | p ∧ ¬q |(¬p ∧ q) V (p ∧ ¬q)|
+|---|---|-------|----|----|--------|--------|--------------------|
+| T | T |   F   | F | F | F | F | F |
+| T | F |   T   | F | T | F | T | T | 
+| F | T |   T   | T | F | T | F | T |
+| F | F |   F   | T | T | F | F | F | 
 
 # How to approach a compound proposition
 pro tip when you are faced with a complex ugly looking compound proposition
