@@ -8,6 +8,7 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
 * [Common Operations](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Common-Operations)
 ## 1. Logic
 * [Proposition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition)
+  * [Truth Value and Proposition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition#truth-value-and-proposition)
 * [Logical Equivalence](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence)
 * [Proposition with variables](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition-with-variables)
 * [Inference](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference)
