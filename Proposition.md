@@ -215,3 +215,20 @@ Determine the truth table
 | F | T | F | T | F | T | **F** | 
 | F | F | T | F | T | T | **T** |
 | F | F | F | T | T | T | **T** | 
+
+## Biconditional Proposition: p ↔ q
+
+p ↔ q can be translated as
+
+* p is necessary and sufficient for q
+* if p then q, and conversely
+* p if and only if q
+
+p ↔ q is only true when both truth values are equal 
+
+| p | q | p ↔ q |
+|-----|------|---|
+| T | T | T |
+| T | F | F |
+| F | T | F |
+| F | F | T |
