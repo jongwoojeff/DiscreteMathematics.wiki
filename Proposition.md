@@ -232,3 +232,61 @@ p ↔ q is only true when both truth values are equal
 | T | F | F |
 | F | T | F |
 | F | F | T |
+
+**Updated priorities for approaching compound propositions**
+
+1. brackets ()
+2. negation ¬
+3. conjunction ∧
+4. disjunction V
+5. one way implication →
+6. both ways implication ↔
+
+### Examples
+Determine the truth table and its type
+
+1. [p ∧ (p → q)] → q
+
+| p | q | p → q | p ∧ (p → q) | [p ∧ (p → q)] → q |
+|---|---|----|----|--------|
+| T | T | T | T | T |
+| T | F | F | F | T |
+| F | T | T | F | T |
+| F | F | T | F | T |
+
+**Tautology**
+
+2. ¬p ↔ (p V ¬p)
+
+| p | ¬p | p V ¬p | ¬p ↔ (p V ¬p) |
+|-----|------|---|---|
+| T | F | T | F |
+| F | T | T | T |
+
+**Contingency**
+
+3. (p ↔ ¬q) ∧ (p ∧ q)
+
+| p | q | ¬q | p ↔ ¬q | p ∧ q |(p ↔ ¬q) ∧ (p ∧ q)|
+|---|---|----|----|--------|--------|
+| T | T | F | F | T | F |
+| T | F | T | T | F | F |
+| F | T | F | T | F | F |
+| F | F | T | F | F | F |
+
+**Contradiction**
+
+# Converse, Inverse, and Contraposition
+For proposition p → q
+## Converse
+Switch hypothesis and result
+
+q → p
+## Inverse
+Negate the whole proposition
+
+¬p → ¬q
+### Contraposition
+Converse then Inverse
+
+¬q → ¬p
