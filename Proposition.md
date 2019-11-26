@@ -141,10 +141,10 @@ From left to right following the priorities ->
 | F | F | T | F | T | T | **F** | 
 
 # Types of compound proposition
-## Tautology
+## Tautology(T)
 Always true no matter what the individual parts are.
 
-## Contradiction
+## Contradiction(F)
 Always false no matter what the individual parts are.
 
 ## Contingency
@@ -153,6 +153,7 @@ Neither true nor false; truth value changes based on the individual parts.
 ### Examples
 Determine the type
 1. ¬p
+
 |  p  | ¬p |
 |-----|------|
 |  T  |  F |
@@ -161,6 +162,7 @@ Determine the type
 **Contingency**
 
 2. p ∨ ¬p
+
 | p | ¬p | p ∨ ¬p |
 |-----|------|---|
 | T | F | T |
@@ -169,6 +171,7 @@ Determine the type
 **Tautology**
 
 3. p ∧ ¬p
+
 | p | ¬p | p ∧ ¬p |
 |-----|------|---|
 | T | F | F |
