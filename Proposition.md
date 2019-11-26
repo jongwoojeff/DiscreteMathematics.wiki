@@ -291,7 +291,7 @@ Converse then Inverse
 
 **¬q → ¬p**
 
-| p | q | p → q | Converse | Inverse |Contraposition|
+| p | q | p → q | q → p (con) | ¬p → ¬q (in) |¬q → ¬p (contra)|
 |---|---|----|----|--------|--------|
 | T | T | T | T | T | T |
 | T | F | F | T | T | F |
@@ -305,28 +305,40 @@ Determine the converse, inverse, and contraposition of a proposition and their t
 For an integer x, if x >= 50, then x <= 30. Solve for x = 70, 23, 46
 
 Original: if x >= 50, then x <= 30
+
 Converse: if x <= 30, then x >= 50
+
 Inverse: if x < 50, then x > 30
+
 Contraposition: if x > 30, then x < 50
 
 x = 70
 
 Original: False
+
 Converse: True
+
 Inverse: True
+
 Contraposition: False
 
 x = 23
 
 Original: True
+
 Converse: False
+
 Inverse: False
+
 Contraposition: True
 
 x = 46
 
 Original: True
+
 Converse: False
+
 Inverse: True
+
 Contraposition: True
 
