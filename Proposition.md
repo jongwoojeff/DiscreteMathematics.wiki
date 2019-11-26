@@ -203,6 +203,8 @@ Determine the truth table
 
 (¬p V r) → ¬q
 
+[follow the priorities!](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition#how-to-approach-a-compound-proposition)
+
 | p | q | r | ¬p | ¬q | ¬p V r |(¬p V r) → ¬q
 |---|---|----|----|--------|--------|--------------------|
 | T | T | T | F | F | T | **F** |
