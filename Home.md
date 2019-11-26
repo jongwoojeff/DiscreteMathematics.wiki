@@ -9,6 +9,10 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
 ## 1. Logic
 * [Proposition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition)
   * [Truth Value and Proposition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition#truth-value-and-proposition)
+  * [Logical Operation and Compound Proposition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition#logical-operation-and-compound-proposition)
+  * [How To Solve A Compound Proposition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition#how-to-approach-a-compound-proposition)
+  * [Conditional Proposition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition#conditional-proposition--implication-p--q)
+  * [Converse, Inverse, Contraposition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition#converse-inverse-and-contraposition)
 * [Logical Equivalence](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence)
 * [Proposition with variables](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition-with-variables)
 * [Inference](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference)
