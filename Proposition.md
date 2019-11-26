@@ -178,3 +178,22 @@ Determine the type
 | F | T | F |
 
 **Contradiction**
+
+# Conditional Proposition / Implication: p → q
+
+p → q can be translated as:
+
+* if p, then q
+* p implies q
+* p is sufficient for q
+* p only if q
+* q is necessary for p
+
+**p → q is only false when p is true and q is false**
+
+| p | q | p → q |
+|-----|------|---|
+| T | T | T |
+| T | F | F |
+| F | T | T |
+| F | F | T |
