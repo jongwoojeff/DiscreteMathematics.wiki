@@ -302,7 +302,7 @@ Converse then Inverse
 ### Example
 Determine the converse, inverse, and contraposition of a proposition and their truth vales
 
-For an integer x, if x >= 50, then x <= 30. Solve for x = 70, 23, 46
+**For an integer x, if x >= 50, then x <= 30. Solve for x = 70, 23, 46**
 
 
 Original: if x >= 50, then x <= 30
