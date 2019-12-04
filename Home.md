@@ -17,6 +17,8 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
   * [Definition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence#definition-p--q)
   * [Useful Laws](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence#useful-laws-for-logical-equivalence)
 * [Proposition with variables](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition-with-variables)
+  * [Propositional Function](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition-with-variables#propositional-function-px)
+  * [Quantifiers](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition-with-variables#quantifiers)
 * [Inference](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference)
 ## 2. Proofs
 ## 3. Relation
