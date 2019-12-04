@@ -14,6 +14,8 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
   * [Conditional Proposition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition#conditional-proposition--implication-p--q)
   * [Converse, Inverse, Contraposition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition#converse-inverse-and-contraposition)
 * [Logical Equivalence](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence)
+  * [Definition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence#definition-p--q)
+  * [Useful Laws](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence#useful-laws-for-logical-equivalence)
 * [Proposition with variables](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition-with-variables)
 * [Inference](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference)
 ## 2. Proofs
