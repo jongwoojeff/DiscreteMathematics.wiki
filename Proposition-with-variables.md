@@ -1,7 +1,7 @@
 # Propositional Function: P(x)
 A sentence expressed in a way that would assume the value of true or false, except that within the sentence there is a variable (x) that is not defined or specified, which leaves the statement undetermined. (According to Wikipedia)
 
-# Domain of Discourse: D
+## Domain of Discourse: D
 Scope of values for the variable included in a propositional function
 
 ### Examples
