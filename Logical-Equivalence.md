@@ -19,3 +19,8 @@ Propositions _p → q_ and _¬p V q_ produce the same truth values!
 ![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/laws.png)
 
 ### Examples
+Simplify the compound propositions with above laws and produce the truth value if possible
+![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/law-1.png)
+![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/law-2.png)
+![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/law-3.png)
+
