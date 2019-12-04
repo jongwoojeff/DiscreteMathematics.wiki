@@ -14,3 +14,8 @@ Show that p → q is logically equivalent to ¬p V q
 Propositions _p → q_ and _¬p V q_ produce the same truth values!
 
 ∴ p → q ≡ ¬p V q
+
+# Useful laws for logical equivalence
+![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/laws.png)
+
+### Examples
