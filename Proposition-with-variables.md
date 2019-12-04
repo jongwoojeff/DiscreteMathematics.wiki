@@ -24,12 +24,15 @@ All values included in the Domain of Disclose(D) for propositional function. P(x
 When Domain of Disclose(D) is Integers(Z), find the truth values for the propositional functions.
 
 **P(x): x is a real number**
+
 ∀x P(x): for every integer x, x is a real number. True
 
 **P(x): x is a natural number**
+
 ∀x P(x): for every integer x, x is a natural number. False
 
 **P(x): x is an imaginary number**
+
 ∀x P(x): for every integer x, x is an imaginary number. False
 
 ## Existential Quantifier: ∃
@@ -39,10 +42,13 @@ At least one value included in the Domain of Disclose(D) for propositional funct
 When Domain of Disclose(D) is Integers(Z), find the truth values for the propositional functions.
 
 **P(x): x is a real number**
+
 ∃x P(x): there exists an integer x such that x is a real number. True
 
 **P(x): x is a natural number**
+
 ∃x P(x): there exists an integer x such that x is a natural. True
 
 **P(x): x is an imaginary number**
+
 ∃x P(x): there exists an integer x such that x is an imaginary number. False
