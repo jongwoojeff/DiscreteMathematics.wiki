@@ -21,7 +21,7 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
   * [Quantifiers](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition-with-variables#quantifiers)
 * [Inference](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference)
   * [Types of Inference](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference#types-of-inference)
-  * [Logical Inference Laws](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference#Logical-Inference-Laws)
+  * [Logical Inference Laws](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference#logical-inference-laws)
 ## 2. Proofs
 ## 3. Relation
 ## 4. Functions
