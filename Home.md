@@ -23,6 +23,13 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
   * [Types of Inference](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference#types-of-inference)
   * [Logical Inference Laws](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference#logical-inference-laws)
 ## 2. Proofs
+* [Types of Proofs](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Types-of-Proofs)
+  * [Direct Proof](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Types-of-Proofs#direct-proof)
+  * [Proof by Contraposition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Types-of-Proofs#proof-by-contraposition)
+  * [Proof by Contradiction](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Types-of-Proofs#proof-by-contradiction)
+  * [Existence Proof](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Types-of-Proofs#existence-proof)
+  * [Proof by Counter-Example](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Types-of-Proofs#proof-by-counter-example)
+* [Mathematical Induction](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Mathematical-Induction)
 ## 3. Relation
 ## 4. Functions
 ## 5. Graphs
