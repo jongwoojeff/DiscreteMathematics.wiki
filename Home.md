@@ -20,6 +20,8 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
   * [Propositional Function](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition-with-variables#propositional-function-px)
   * [Quantifiers](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Proposition-with-variables#quantifiers)
 * [Inference](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference)
+  * [Types of Inference](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference#types-of-inference)
+  * [Logical Inference Laws](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Inference#Logical-Inference-Laws)
 ## 2. Proofs
 ## 3. Relation
 ## 4. Functions
