@@ -52,3 +52,6 @@ When Domain of Disclose(D) is Integers(Z), find the truth values for the proposi
 **P(x): x is an imaginary number**
 
 ∃x P(x): there exists an integer x such that x is an imaginary number. False
+
+## Quantifiers with logic operations
+![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/quantifiers-with-op.png)
