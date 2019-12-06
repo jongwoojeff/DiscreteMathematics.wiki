@@ -11,6 +11,7 @@ p → q ≡ ¬q → ¬p
 ![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/contraposition-eg.png)
 # Proof by Contradiction
 ![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/contradict-def.png)
+Check [useful laws](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Logical-Equivalence#useful-laws-for-logical-equivalence) if you don't recall these laws
 ### Examples
 ![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/contradic-eg.png)
 # Existence Proof
