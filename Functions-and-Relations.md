@@ -32,11 +32,17 @@ both injective and surjective; therefore, Bijective
 when f: A ⇒ B and g: B ⇒ C, function composition can be expressed as g(f(x)) or g ∘ f
 ![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/func-comp.png)
 
-## Function Composition Laws
+## Useful tips for Function Composition
 when f: A ⇒ B and g: B ⇒ C and g ∘ f is a function composition
 
 1. if both f and g are injective, g ∘ f is injective
 
 2. if both f and g are surjective, g ∘ f is surjective
 
-3. 
+3. if both f and g are bijective, g ∘ f is bijective
+
+4. if g ∘ f is injective, f is injective
+
+5. if g ∘ f surjective, g is surjective
+
+6. if g ∘ f is bijective, f is injective and g is surjective
