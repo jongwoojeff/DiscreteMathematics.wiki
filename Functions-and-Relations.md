@@ -29,3 +29,14 @@ Every element in C has at least one corresponding input. Therefore, Surjective.
 
 both injective and surjective; therefore, Bijective
 ## Function Composition 
+when f: A ⇒ B and g: B ⇒ C, function composition can be expressed as g(f(x)) or g ∘ f
+![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/func-comp.png)
+
+## Function Composition Laws
+when f: A ⇒ B and g: B ⇒ C and g ∘ f is a function composition
+
+1. if both f and g are injective, g ∘ f is injective
+
+2. if both f and g are surjective, g ∘ f is surjective
+
+3. 
