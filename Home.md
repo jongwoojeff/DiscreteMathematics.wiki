@@ -30,9 +30,6 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
   * [Existence Proof](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Types-of-Proofs#existence-proof)
   * [Proof by Counter-Example](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Types-of-Proofs#proof-by-counter-example)
 * [Mathematical Induction](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Mathematical-Induction)
-## 3. Relation
-## 4. Functions
-## 5. Graphs
-## 6. Trees
-## 7. Permutations, Combinations, and Probability
-## 8. Intro to Algorithms
+## 3. Functions and Relations
+## 4. Graphs
+## 5. Trees
