@@ -31,5 +31,8 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
   * [Proof by Counter-Example](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Types-of-Proofs#proof-by-counter-example)
 * [Mathematical Induction](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Mathematical-Induction)
 ## 3. Functions and Relations
+* [Classes of Function](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Functions-and-Relations#classes-of-functions)
+* [Function Composition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Functions-and-Relations#function-composition)
+* [Useful Tips](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Functions-and-Relations#useful-tips-for-function-composition)
 ## 4. Graphs
 ## 5. Trees
