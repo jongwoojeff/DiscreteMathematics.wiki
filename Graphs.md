@@ -23,6 +23,19 @@ out degree: edges going outwards a node.
 in degree: edges coming towards a node.
 ### 
 # Types
+### Subgraph
+includes only partial nodes and partial edges
+### Spanning Graph
+all nodes but only partial edges
 
+![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/Screen%20Shot%202019-12-16%20at%204.24.50%20PM.png)
+### Isomorphic Graph
+Two graphs which contain the same number of graph vertices connected in the same way are said to be isomorphic
+
+![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/isomorphic.png)
+### Planar Graph
+A graph that can be embedded in the plane, i.e., it can be drawn on the plane in such a way that its edges intersect only at their endpoints. In other words, it can be drawn in such a way that no edges cross each other
+
+![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/planar.jpeg)
 # Expressions
 # Euler & Hamilton
