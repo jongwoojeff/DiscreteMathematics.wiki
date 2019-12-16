@@ -9,6 +9,8 @@ An edge with only one incident node.
 when there's more than one edge between two nodes.
 ### Directed Graph: G = <V, E>
 Edges are represented as arrows with directions.
+
+![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/graph.jpg)
 ### Weighted Graph: W = [u,v]
 Edges contain weights
 ### Degree: d(v)
