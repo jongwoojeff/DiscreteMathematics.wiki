@@ -37,5 +37,8 @@ Two graphs which contain the same number of graph vertices connected in the same
 A graph that can be embedded in the plane, i.e., it can be drawn on the plane in such a way that its edges intersect only at their endpoints. In other words, it can be drawn in such a way that no edges cross each other
 
 ![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/planar.jpeg)
+### Complete Graph
+for all n nodes in a graph, each node should have n - 1 edges
+
 # Expressions
 # Euler & Hamilton
