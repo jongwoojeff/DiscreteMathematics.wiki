@@ -40,5 +40,9 @@ A graph that can be embedded in the plane, i.e., it can be drawn on the plane in
 ### Complete Graph
 for all n nodes in a graph, each node should have n - 1 edges
 
-# Expressions
-# Euler & Hamilton
+![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/complete-graph.gif)
+
+### Bipartite Graph
+a graph whose vertices can be divided into two disjoint and independent sets and such that every edge connects a vertex in to one in
+
+![](https://github.com/jongwoojeff/DiscreteMathematics/blob/master/images/bipartite-graph.png)
