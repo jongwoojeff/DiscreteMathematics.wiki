@@ -37,4 +37,3 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
 ## 4. Graphs
 * [Definitions](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Graphs#definitions)
 * [Types](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Graphs#types)
-## 5. Trees
