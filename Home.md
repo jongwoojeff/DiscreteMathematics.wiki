@@ -35,4 +35,6 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
 * [Function Composition](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Functions-and-Relations#function-composition)
 * [Useful Tips](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Functions-and-Relations#useful-tips-for-function-composition)
 ## 4. Graphs
+* [Definitions](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Graphs#definitions)
+* [Types](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Graphs#types)
 ## 5. Trees
