@@ -45,3 +45,8 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
 * [Tree Implementation](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Tree-Implementation)
 
 Feel free to email me at jongwoo2@illinois.edu if you want me to add more contents!
+
+# Acknowledgement
+* [Mathematics for Computer Science MIT](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-spring-2015/readings/MIT6_042JS15_textbook.pdf)
+* [Wolfram Alpha](https://www.wolframalpha.com/)
+* [GeeksForGeeks](https://www.geeksforgeeks.org/)
