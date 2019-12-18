@@ -37,5 +37,9 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
 ## 4. Graphs
 * [Definitions](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Graphs#definitions)
 * [Types](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Graphs#types)
+## 5. Trees
+* [Definitions](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Trees#definitions)
+* [Binary Tree](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Trees#binary-tree)
+* [Tree Traversals](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Tree-Traversals)
 
 Feel free to email me at jongwoo2@illinois.edu if you want me to add more contents!
