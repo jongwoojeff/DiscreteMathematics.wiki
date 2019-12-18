@@ -43,7 +43,7 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
 * [Tree Traversals](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Tree-Traversals)
 * [Binary Search Tree](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Binary-Search-Tree)
 * [Tree Implementation](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Tree-Implementation)
-## Intro to Algorithms
+## 6. Intro to Algorithms
 
 
 Feel free to email me at jongwoo2@illinois.edu if you want me to add more contents!
