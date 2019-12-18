@@ -45,6 +45,7 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
 * [Tree Implementation](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Tree-Implementation)
 ## 6. Intro to Algorithms
 * [Complexity](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Algorithms)
+* [Basic Algorithms](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Basic-Algorithms)
 
 
 Feel free to email me at jongwoo2@illinois.edu if you want me to add more contents!
