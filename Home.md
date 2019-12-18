@@ -41,5 +41,6 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
 * [Definitions](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Trees#definitions)
 * [Binary Tree](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Trees#binary-tree)
 * [Tree Traversals](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Tree-Traversals)
+* [Binary Search Tree](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Binary-Search-Tree)
 
 Feel free to email me at jongwoo2@illinois.edu if you want me to add more contents!
