@@ -46,6 +46,14 @@ Discrete mathematics can be daunting and hard to wrap your head around. With thi
 ## 6. Intro to Algorithms
 * [Complexity](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Algorithms)
 * [Basic Algorithms](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Basic-Algorithms)
+  * [Euclidean Algorithm](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Basic-Algorithms#euclid-algorithm-gcdab)
+  * [Recursive Algorithm](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Basic-Algorithms#recursive-algorithm)
+  * [Linear Search Algorithm](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Basic-Algorithms#linear-search-algorithm)
+  * [Binary Search Algorithm](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Basic-Algorithms#binary-search-algorithm)
+  * [Bubble Sort ](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Basic-Algorithms#bubble-sort)
+  * [Insertion Sort](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Basic-Algorithms#insertion-sort)
+  * [Quick Sort](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Basic-Algorithms#quick-sort)
+  * [Merge Sort](https://github.com/jongwoojeff/DiscreteMathematics/wiki/Basic-Algorithms#merge-sort)
 
 
 Feel free to email me at jongwoo2@illinois.edu if you want me to add more contents!
